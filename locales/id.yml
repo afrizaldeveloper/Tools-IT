@@ -1,0 +1,400 @@
+home:
+  categories:
+    newestTools: Alat terbaru
+    favoriteTools: Alat favorit Anda
+    allTools: Semua alat
+    favoritesDndToolTip: Seret dan lepas untuk mengatur ulang favorit
+  subtitle: 'Afrizal tools untuk developer'
+  toggleMenu: 'Tampilkan menu'
+  home: Beranda
+  uiLib: 'UI Library'
+  support: 'Dukung pengembangan IT-Tools'
+  buyMeACoffee: 'Belikan saya kopi'
+  follow:
+    title: 'Suka IT-Tools?'
+    p1: 'Berikan kami bintang di'
+    githubRepository: 'Repositori GitHub IT-Tools'
+    p2: 'atau ikuti kami di'
+    twitterXAccount: 'Akun X IT-Tools'
+    thankYou: 'Terima kasih!'
+  nav:
+    github: 'Repositori GitHub'
+    githubRepository: 'Repositori GitHub IT-Tools'
+    twitterX: 'Akun X'
+    twitterXAccount: 'Akun X IT-Tools'
+    about: 'Tentang IT-Tools'
+    aboutLabel: 'Tentang'
+    darkMode: 'Mode gelap'
+    lightMode: 'Mode terang'
+    mode: 'Ubah mode gelap/terang'
+
+about:
+  content: >
+    # Tentang IT-Tools
+
+    Website luar biasa ini, dibuat dengan ❤ oleh [Afrizal Developer](https://github.com/afrizaldeveloper), mengumpulkan berbagai alat yang berguna bagi developer dan orang-orang yang bekerja di bidang IT. Jika Anda merasa ini bermanfaat, silakan bagikan kepada siapa saja yang menurut Anda juga akan membutuhkannya, dan jangan lupa untuk menandainya!
+
+    IT Tools bersifat open-source (di bawah lisensi GPL-3.0) dan gratis, dan akan selalu gratis. Namun biaya hosting dan domain tetap harus dibayar. Jika Anda ingin mendukung kerja saya dan mendorong saya menambah lebih banyak alat, Anda bisa mendukung melalui [afrizaldeveloper].
+
+    ## Teknologi
+
+    IT Tools dibuat dengan Vue.js (Vue 3) menggunakan komponen dari Naive UI, dan dihosting serta dideploy secara otomatis oleh Vercel. Beberapa library open-source pihak ketiga juga digunakan, daftar lengkapnya ada di berkas [package.json] dalam repositori.
+
+    ## Menemukan bug? Ada alat yang kurang?
+
+    Jika Anda membutuhkan alat yang belum tersedia dan menurut Anda akan berguna, Anda dipersilakan untuk mengajukan permintaan fitur di bagian [issues] di repositori GitHub.
+
+    Jika Anda menemukan bug atau sesuatu tidak bekerja sebagaimana mestinya, silakan laporkan bug tersebut di bagian [issues] di repositori GitHub.
+
+404:
+  notFound: '404 Tidak Ditemukan'
+  sorry: 'Maaf, halaman ini tampaknya tidak ada'
+  maybe: 'Mungkin cache sedang bertingkah, coba muat ulang paksa?'
+  backHome: 'Kembali ke beranda'
+
+favoriteButton:
+  remove: 'Hapus dari favorit'
+  add: 'Tambah ke favorit'
+
+toolCard:
+  new: Baru
+
+search:
+  label: Cari
+
+tools:
+  categories:
+    favorite-tools: 'Alat favorit Anda'
+    crypto: Kriptografi
+    converter: Konverter
+    web: Web
+    images and videos: 'Gambar & Video'
+    development: Pengembangan
+    network: Jaringan
+    math: Matematika
+    measurement: Pengukuran
+    text: Teks
+    data: Data
+
+  password-strength-analyser:
+    title: Analisis kekuatan password
+    description: Ketahui seberapa kuat password Anda dengan analisis lokal dan estimasi waktu crack.
+
+  chronometer:
+    title: Kronometer
+    description: Mengukur durasi aktivitas. Fungsinya seperti stopwatch sederhana.
+
+  token-generator:
+    title: Generator token
+    description: Hasilkan string acak dengan karakter yang Anda inginkan.
+
+    uppercase: Huruf besar (ABC…)
+    lowercase: Huruf kecil (abc…)
+    numbers: Angka (123…)
+    symbols: Simbol (!-;…)
+    length: Panjang
+    tokenPlaceholder: 'Token...'
+    copied: Token disalin ke clipboard
+    button:
+      copy: Salin
+      refresh: Refresh
+
+  percentage-calculator:
+    title: Kalkulator persentase
+    description: Hitung persentase dan konversi nilai dengan mudah.
+
+  svg-placeholder-generator:
+    title: Generator SVG placeholder
+    description: Buat placeholder SVG untuk aplikasi Anda.
+
+  json-to-csv:
+    title: JSON ke CSV
+    description: Konversi JSON ke CSV dengan deteksi header otomatis.
+
+  camera-recorder:
+    title: Perekam kamera
+    description: Ambil foto atau rekam video dari kamera/webcam.
+
+  keycode-info:
+    title: Informasi keycode
+    description: Temukan keycode, lokasi, dan modifier dari tombol yang ditekan.
+
+  emoji-picker:
+    title: Pemilih emoji
+    description: Salin emoji dengan mudah serta lihat unicode & code point.
+
+  color-converter:
+    title: Konverter warna
+    description: Konversi warna antar format hex, rgb, hsl dan nama CSS.
+
+  bcrypt:
+    title: Bcrypt
+    description: Hash dan bandingkan string menggunakan bcrypt.
+
+  crontab-generator:
+    title: Generator crontab
+    description: Validasi dan buat jadwal cron lengkap beserta penjelasannya.
+
+  http-status-codes:
+    title: Kode status HTTP
+    description: Daftar lengkap kode status HTTP, nama, dan artinya.
+
+  sql-prettify:
+    title: Format SQL
+    description: Percantik query SQL Anda (mendukung berbagai dialek).
+
+  benchmark-builder:
+    title: Pembuat benchmark
+    description: Bandingkan waktu eksekusi beberapa tugas dengan mudah.
+
+  git-memo:
+    title: Git cheatsheet
+    description: Akses cepat daftar perintah Git yang sering digunakan.
+
+  slugify-string:
+    title: Slugify string
+    description: Membuat string aman untuk URL, nama file, dan ID.
+
+  encryption:
+    title: Enkripsi / dekripsi teks
+    description: Enkripsi teks dan dekripsi ciphertext menggunakan AES, TripleDES, Rabbit, RC4, dll.
+
+  random-port-generator:
+    title: Generator port acak
+    description: Hasilkan port acak di luar rentang port terkenal.
+
+  yaml-prettify:
+    title: Format YAML
+    description: Percantik YAML Anda.
+
+  eta-calculator:
+    title: Kalkulator ETA
+    description: Hitung perkiraan waktu selesai sebuah proses.
+
+  roman-numeral-converter:
+    title: Konverter angka Romawi
+    description: Konversi angka Romawi ke angka dan sebaliknya.
+
+  hmac-generator:
+    title: Generator HMAC
+    description: Buat hash HMAC menggunakan secret key & algoritma pilihan Anda.
+
+  bip39-generator:
+    title: Generator BIP39
+    description: Buat passphrase BIP39 dari mnemonic atau secara acak.
+
+  base64-file-converter:
+    title: Konverter file Base64
+    description: Konversi string, file, atau gambar ke Base64.
+
+  list-converter:
+    title: Konverter daftar
+    description: Ubah data berbasis kolom. Bisa transpose, prefix, sort, lowercase, dll.
+
+  base64-string-converter:
+    title: Encoder/decoder Base64
+    description: Encode dan decode string Base64.
+
+  toml-to-yaml:
+    title: TOML ke YAML
+    description: Parsing dan konversi TOML ke YAML.
+
+  math-evaluator:
+    title: Evaluator matematika
+    description: Hitung ekspresi matematika lengkap dengan fungsi-fungsi umum.
+
+  json-to-yaml-converter:
+    title: JSON ke YAML
+    description: Konversi JSON ke YAML secara langsung.
+
+  url-parser:
+    title: URL parser
+    description: Parsing URL menjadi komponen-komponennya.
+
+  iban-validator-and-parser:
+    title: Validator dan parser IBAN
+    description: Validasi IBAN dan lihat informasi lengkapnya.
+
+  user-agent-parser:
+    title: Parser user-agent
+    description: Deteksi browser, OS, CPU, dan perangkat dari user-agent string.
+
+  numeronym-generator:
+    title: Generator numeronym
+    description: Buat numeronym seperti "i18n" atau "l10n".
+
+  case-converter:
+    title: Konverter huruf besar/kecil
+    description: Ubah format kapitalisasi teks.
+
+  html-entities:
+    title: Escape HTML entities
+    description: Escape/unescape karakter HTML seperti <, >, &, dll.
+
+  json-prettify:
+    title: Format JSON
+    description: Percantik JSON Anda.
+
+  docker-run-to-docker-compose-converter:
+    title: Konversi docker run → compose
+    description: Ubah perintah "docker run" menjadi file docker-compose.
+
+  mac-address-lookup:
+    title: Cek vendor MAC Address
+    description: Temukan vendor/manufaktur dari MAC Address.
+
+  mime-types:
+    title: MIME types
+    description: Konversi MIME type ke ekstensi file dan sebaliknya.
+
+  toml-to-json:
+    title: TOML ke JSON
+    description: Konversi TOML ke JSON.
+
+  lorem-ipsum-generator:
+    title: Generator Lorem ipsum
+    description: Buat teks Lorem Ipsum sebagai placeholder.
+
+  qrcode-generator:
+    title: Generator QR Code
+    description: Buat & unduh QR untuk URL atau teks.
+
+  wifi-qrcode-generator:
+    title: QR WiFi
+    description: Buat QR code untuk login WiFi otomatis.
+
+  xml-formatter:
+    title: Format XML
+    description: Percantik string XML.
+
+  temperature-converter:
+    title: Konverter suhu
+    description: Konversi suhu antar Kelvin, Celsius, Fahrenheit, dll.
+
+  chmod-calculator:
+    title: Kalkulator chmod
+    description: Hitung permission chmod secara interaktif.
+
+  rsa-key-pair-generator:
+    title: Generator RSA key pair
+    description: Hasilkan key pair RSA baru (private & public).
+
+  html-wysiwyg-editor:
+    title: Editor HTML WYSIWYG
+    description: Editor HTML lengkap yang langsung menampilkan source code.
+
+  yaml-to-toml:
+    title: YAML ke TOML
+    description: Konversi YAML ke TOML.
+
+  mac-address-generator:
+    title: Generator MAC Address
+    description: Hasilkan MAC Address acak sesuai prefiks.
+
+  json-diff:
+    title: Perbandingan JSON
+    description: Lihat perbedaan antara dua JSON.
+
+  jwt-parser:
+    title: Parser JWT
+    description: Decode dan tampilkan isi token JWT.
+
+  date-converter:
+    title: Konverter tanggal/waktu
+    description: Konversi format tanggal dan waktu.
+
+  phone-parser-and-formatter:
+    title: Parser & formatter nomor telepon
+    description: Validasi dan format nomor telepon serta informasinya.
+
+  ipv4-subnet-calculator:
+    title: Kalkulator subnet IPv4
+    description: Parsing CIDR IPv4 serta detail subnetnya.
+
+  og-meta-generator:
+    title: Generator meta Open Graph
+    description: Buat tag metadata untuk sosial media.
+
+  ipv6-ula-generator:
+    title: Generator IPv6 ULA
+    description: Hasilkan alamat IPv6 lokal sesuai RFC4193.
+
+  hash-text:
+    title: Hash teks
+    description: Hash teks dengan MD5, SHA1, SHA2, SHA3, RIPEMD160, dll.
+
+  json-to-toml:
+    title: JSON ke TOML
+    description: Konversi JSON ke TOML.
+
+  device-information:
+    title: Informasi perangkat
+    description: Lihat info perangkat Anda (ukuran layar, user-agent, dll).
+
+  pdf-signature-checker:
+    title: Pemeriksa tanda tangan PDF
+    description: Periksa apakah PDF sudah ditandatangani dan apakah valid.
+
+  json-minify:
+    title: Minify JSON
+    description: Kompres JSON dengan menghapus spasi tidak perlu.
+
+  ulid-generator:
+    title: Generator ULID
+    description: Buat ULID acak.
+
+  string-obfuscator:
+    title: Obfuscator string
+    description: Menyamarkan string seperti token atau IBAN.
+
+  base-converter:
+    title: Konverter bilangan basis
+    description: Ubah bilangan antar basis (hex, dec, bin, base64, dll).
+
+  yaml-to-json-converter:
+    title: YAML ke JSON
+    description: Konversi YAML ke JSON.
+
+  uuid-generator:
+    title: Generator UUID
+    description: Buat UUID acak.
+
+  ipv4-address-converter:
+    title: Konverter alamat IPv4
+    description: Konversi alamat IPv4 ke desimal, biner, hex, atau IPv6.
+
+  text-statistics:
+    title: Statistik teks
+    description: Hitung karakter, kata, ukuran byte, dll.
+
+  text-to-nato-alphabet:
+    title: Teks ke alfabet NATO
+    description: Ubah teks ke alfabet fonetik NATO.
+
+  basic-auth-generator:
+    title: Generator Basic Auth
+    description: Buat header auth Base64 dari username + password.
+
+  text-to-unicode:
+    title: Teks ke Unicode
+    description: Konversi teks ke unicode dan sebaliknya.
+
+  ipv4-range-expander:
+    title: Ekspansi rentang IPv4
+    description: Hitung subnet valid dari rentang IP awal–akhir.
+
+  text-diff:
+    title: Perbandingan teks
+    description: Lihat perbedaan antara dua teks.
+
+  otp-generator:
+    title: Generator OTP
+    description: Buat & validasi OTP berbasis waktu.
+
+  url-encoder:
+    title: Encoder/decoder URL
+    description: Encode/decode string URL-encoded.
+
+  text-to-binary:
+    title: Teks ke biner ASCII
+    description: Konversi teks ke biner ASCII dan sebaliknya.
