@@ -82,7 +82,7 @@ const tools = computed<ToolCategory[]>(() => [
           <div>
             © {{ new Date().getFullYear() }}
             <c-link target="_blank" rel="noopener" href="">
-              Corentin Thomasset
+              Afrizal Developer
             </c-link>
           </div>
         </div>
